@@ -10,9 +10,9 @@ Planning summer camp for our kids took a dozen browser tabs and a long spreadshe
 
 My wife and I run a web design and analytics studio for small businesses, and I built the platform it runs on with Cloudflare and Terraform. Clients leave notes right on their site and hear back from one of us, their analytics come in plain words, and we both get an email if anything breaks.
 
-### My Health Today
+### [My Health Today](https://myhealthtoday.dev)
 
-I built this one for my mom. When her care changes hands, it compares the new medication list with ours and keeps every difference open until someone confirms it was intended or gets it fixed. It pulls her records from Epic MyChart over SMART on FHIR, and she checks in from her phone in two minutes a day. It's private to our family, so there's no public link.
+I built this one for my mom. When her care changes hands, it compares the new medication list with ours and keeps every difference open until someone confirms it was intended or gets it fixed. It pulls her records from Epic MyChart over SMART on FHIR, and she checks in from her phone in about three minutes a day. The app is private to our family, but you can try the medication check on its site with a made-up patient.
 
 ### Say hello
 
